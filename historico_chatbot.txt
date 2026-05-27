@@ -1,0 +1,36 @@
+[27/05/2026 10:16:50]
+Usuário: ajuda
+Chatbot: Eu sou o assistente inteligente. Sei: cumprimentar, dizer horas e data, explicar sobre Python, Inteligência Artificial e Redes, responder sobre o Brasil, sobre a Unipiaget e o Professor, fazer contas, pesquisar na Wikipédia e salvar nosso histórico.
+--------------------------------------------------
+[27/05/2026 10:17:20]
+Usuário: que horas são ?
+Chatbot: Agora são exatamente 10:17 horas.
+--------------------------------------------------
+[27/05/2026 10:17:38]
+Usuário: qual a data de hoje?
+Chatbot: Hoje é dia 27 de May de 2026.
+--------------------------------------------------
+[27/05/2026 10:17:58]
+Usuário: o que é python?
+Chatbot: Python é uma linguagem de programação interpretada, de alto nível e muito versátil. É a mais usada no mundo para Inteligência Artificial, Ciência de Dados, Automação e Desenvolvimento Web.
+--------------------------------------------------
+[27/05/2026 10:18:16]
+Usuário: quem descobriu o brasil?
+Chatbot: O território brasileiro foi descoberto por Pedro Álvares Cabral no dia 22 de abril de 1500, durante uma expedição portuguesa que chegou ao litoral sul da atual Bahia.
+--------------------------------------------------
+[27/05/2026 10:18:34]
+Usuário: fale sobre a unipiaget
+Chatbot: Inteligência Artificial é a área da computação que cria sistemas capazes de simular o raciocínio humano, aprender com dados, reconhecer padrões e tomar decisões.
+--------------------------------------------------
+[27/05/2026 10:19:24]
+Usuário: quem é o professor
+Chatbot: O Professor Doutor Antonio C. Zena é especialista em tecnologia e inteligência artificial, responsável por guiar nossos estudos e projetos na área de computação.
+--------------------------------------------------
+[27/05/2026 10:20:19]
+Usuário: quanto é 125 + 75 * 2
+Chatbot: O resultado de 125 + 75 * 2 é igual a 275.
+--------------------------------------------------
+[27/05/2026 10:20:43]
+Usuário: pesquise sobre inteligência artificial
+Chatbot: Inteligência Artificial é a área da computação que cria sistemas capazes de simular o raciocínio humano, aprender com dados, reconhecer padrões e tomar decisões.
+--------------------------------------------------
